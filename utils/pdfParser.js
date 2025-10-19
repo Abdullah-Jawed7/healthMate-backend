@@ -1,7 +1,7 @@
 import  { PDFParse } from "pdf-parse";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 import  Analysis  from "../models/AnalysisSchema.js"; // assuming you have this schema
-import pdfjs from "@/utils/pdfNodeShim.js";
+import pdfjs from "./pdfNodeshim.js";
 PDFParser.PDFJS = pdfjs;
 // initialize Gemini
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
